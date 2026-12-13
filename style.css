@@ -1,0 +1,219 @@
+
+
+body {
+    font-family: Calibri, sans-serif;
+    background-color: #f4f6fb;
+    margin: 0;
+    padding: 0;
+    color: #333;
+}
+
+
+main {
+    width: 85%;
+    margin: 60px auto;
+    background-color: white;
+    border: 1px solid #e0e4ed;
+    border-radius: 10px;
+}
+h1 {
+    text-align: center;
+    color: #017eba;
+    margin-top: 30px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+
+.tabhead {
+    background-color: #017eba;
+    color: white;
+}
+
+
+th, td {
+    padding: 15px;
+    border-bottom: 1px solid #e5e7eb;
+}
+
+
+th {
+    font-size: 16px;
+    font-weight: bold;
+    text-align: center;
+}
+
+
+.col_number {
+    text-align: center;
+    width: 10%;
+}
+
+
+.col_text {
+    text-align: left;
+    width: 30%;
+}
+
+
+.col_chkbox {
+    text-align: center;
+    width: 10%;
+}
+
+
+.row {
+    background-color: white;
+    transition: background-color 0.2s;
+}
+
+
+.row:hover {
+    background-color: #f0f5ff;
+}
+
+
+.col_chkbox input {
+    width: 17px;
+    height: 17px;
+    cursor: pointer;
+    accent-color: #017eba;
+}
+
+
+#container_summary {
+    color: #555;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 30px;
+    background-color: #f1f3f8;
+    border-top: 1px solid #e0e4ed;
+}
+
+
+#container_summary p {
+    margin: 0;
+    font-weight: bold;
+    font-size: 15px;
+}
+
+
+.btns-en-bas {
+    display: flex;
+    justify-content: flex-end;
+    padding: 15px 20px;
+    gap: 8px;
+}
+
+.buttons-container-center {
+    text-align: center;
+    margin-top: 40px;
+    padding-top: 30px;
+    border-top: 2px solid #eee;
+}
+
+.btn-submit-add,
+.btn-cancel-add {
+    display: inline-block;
+    background-color: #017eba;
+    color: white;
+    border: 1px solid rgba(0, 0, 0, 0.199);
+    padding: 12px 30px;
+    font-size: 16px;
+    text-decoration: none;
+}
+
+.btn-submit-add {
+    margin-right: 20px;
+}
+
+.btn-submit-add:hover,
+.btn-cancel-add:hover {
+    background-color: #004f74;
+}
+
+.btn-add, .btn-del, .btn-consol {
+    height: 38px;
+    padding: 0 18px;
+    border: 1px solid rgba(0, 0, 0, 0.199);
+    color: white;
+    font-weight: bold;
+    font-size: 14px;
+    transition: 0.2s;
+}
+
+
+.btn-add {
+    background-color: #1f6828;
+}
+
+.btn-add:hover {
+    background-color: #123f24;
+}
+
+
+.btn-del {
+    background-color: #e02020;
+}
+
+.btn-del:hover {
+    background-color: #a81717;
+}
+
+  
+.btn-consol {
+    background-color: #e6992f;
+}
+
+.btn-consol:hover {
+    background-color: #c47d18;
+}
+.form-center-group {
+    text-align: center;
+    margin: 40px 0;
+}
+
+.form-label-large {
+    font-size: 18px;
+    font-weight: bold;
+    margin-right: 10px;
+}
+
+.form-input-large {
+    padding: 10px;
+    width: 250px;
+    max-width: 100%;
+    border: 1px solid #999;
+    border-radius: 4px;
+    font-size: 16px;
+    text-align: center;
+}
+.form-group-row {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    margin-bottom: 15px;
+}
+
+.form-label-fixed {
+    display: inline-block;
+    width: 100px;
+    font-weight: bold;
+}
+
+.form-input-standard {
+    padding: 8px;
+    width: 250px;
+    max-width: 100%;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+/* Bouton Modifier (noir, comme dans l'énoncé du TP7) */
+.btn-upd { height: 38px; padding: 0 18px; border: 1px solid rgba(0,0,0,0.199);
+    background-color: #000; color: white; font-weight: bold; font-size: 14px; }
+.btn-upd:hover { background-color: #333; }
